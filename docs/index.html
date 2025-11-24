@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hero Aaron Paul Dugenio | Sales Consultant Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    }
+    body {
+      background: radial-gradient(circle at top, rgba(231,76,60,0.15), transparent 55%), #0a101a;
+      color: #eef2ff;
+      min-height: 100vh;
+      scroll-behavior: smooth;
+    }
+    .nav-link.active {
+      color: #f39c12;
+    }
+    .glass-card {
+      background: rgba(44,62,80,0.65);
+      border: 1px solid rgba(243,156,18,0.2);
+      backdrop-filter: blur(12px);
+    }
+    .profile-placeholder,
+    .profile-photo {
+      width: 180px;
+      aspect-ratio: 1/1;
+      border-radius: 999px;
+      border: 3px solid rgba(243,156,18,0.7);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+    }
+
+    .profile-placeholder {
+      background: linear-gradient(135deg, rgba(243,156,18,0.25), rgba(231,76,60,0.4));
+      display: grid;
+      place-items: center;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #fef3c7;
+    }
+
+    .profile-photo {
+      object-fit: cover;
+      object-position: center;
+    }
+    @media (max-width: 768px) {
+      .nav-links {
+        backdrop-filter: blur(12px);
+        background: rgba(10,16,26,0.95);
+      }
+    }
+  </style>
+</head>
+<body class="text-slate-100">
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-slate-950/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <div class="text-lg font-semibold tracking-wide text-white">Hero Dugenio</div>
+      <div class="nav-links flex gap-4 text-sm font-medium">
+        <a href="#hero" class="nav-link transition hover:text-f39c12">Home</a>
+        <a href="#about" class="nav-link transition hover:text-f39c12">About</a>
+        <a href="#skills" class="nav-link transition hover:text-f39c12">Skills</a>
+        <a href="#experience" class="nav-link transition hover:text-f39c12">Experience</a>
+        <a href="#education" class="nav-link transition hover:text-f39c12">Education</a>
+        <a href="#contact" class="nav-link transition hover:text-f39c12">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl space-y-24 px-4 py-16" id="hero">
+    <section class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+      <div class="space-y-6">
+        <p class="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-1 text-sm text-white/70">
+          🚗 Fresh Graduate Advantage · Sales Consultant Aspirant
+        </p>
+        <h1 class="text-4xl font-bold leading-tight text-white md:text-5xl">
+          Hero Aaron Paul Dugenio
+          <span class="block text-2xl font-semibold text-orange-400 md:text-3xl">Sales Consultant · Automotive Growth Partner</span>
+        </h1>
+        <p class="text-lg text-white/80">
+          Energetic and highly motivated graduate from San Isidro, Pilar, Bohol with hands-on sales hustle and a passion for the car industry.
+          I blend street-smart selling, ecosystem-level thinking, and relentless communication to convert curious drivers into loyal buyers.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="rounded-full bg-orange-500 px-6 py-3 text-sm font-semibold uppercase tracking-wide text-white shadow-lg shadow-orange-500/30 transition hover:-translate-y-1 hover:bg-orange-400">Contact Me</a>
+          <a href="#about" class="rounded-full border border-white/40 px-6 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:-translate-y-1 hover:border-orange-400">Download Resume</a>
+        </div>
+        <div class="grid gap-6 rounded-2xl border border-white/10 bg-slate-900/60 p-6 text-sm text-white/80 sm:grid-cols-3">
+          <div>
+            <p class="text-3xl font-bold text-orange-400">10+</p>
+            <p>Direct street sales campaigns executed</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-orange-400">5+</p>
+            <p>Municipalities engaged with fresh product sales</p>
+          </div>
+          <div>
+            <p class="text-3xl font-bold text-orange-400">100%</p>
+            <p>Commitment to customer-centric delivery</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card rounded-3xl p-6 shadow-2xl flex flex-col items-center text-center lg:text-left lg:items-stretch">
+        <img src="pic.png" alt="Hero Aaron Paul Dugenio" class="profile-photo mb-6 lg:self-center" />
+        <h2 class="text-lg font-semibold text-orange-300">Quick Stats</h2>
+        <dl class="mt-6 space-y-4 text-sm text-white/90">
+          <div class="flex justify-between border-b border-white/10 pb-3">
+            <dt>Location</dt>
+            <dd>San Isidro, Pilar, Bohol</dd>
+          </div>
+          <div class="flex justify-between border-b border-white/10 pb-3">
+            <dt>Target Role</dt>
+            <dd>Sales Consultant (Car Industry)</dd>
+          </div>
+          <div class="flex justify-between border-b border-white/10 pb-3">
+            <dt>Status</dt>
+            <dd>Fresh Graduate · Cum Laude</dd>
+          </div>
+          <div class="flex justify-between border-b border-white/10 pb-3">
+            <dt>Phone</dt>
+            <dd>📞 0994 247 9237</dd>
+          </div>
+          <div class="flex justify-between">
+            <dt>Email</dt>
+            <dd>📧 dugenioheroap10@gmail.com</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="about" class="space-y-8">
+      <div class="flex items-center gap-3">
+        <span class="h-12 w-1 rounded-full bg-orange-500"></span>
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-orange-200">About & Objective</p>
+          <h2 class="text-3xl font-bold text-white">Fueling Dealership Growth</h2>
+        </div>
+      </div>
+      <div class="grid gap-8 md:grid-cols-2">
+        <div class="rounded-3xl border border-white/10 bg-slate-900/60 p-6 text-white/80">
+          <h3 class="mb-4 text-xl font-semibold text-white">Objective</h3>
+          <p>
+            Energetic and highly motivated fresh graduate with a strong interest in sales and a passion for the car industry. Eager to apply excellent communication, interpersonal, and problem-solving skills to excel as a Sales Consultant and contribute to achieving sales targets.
+          </p>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-slate-900/60 p-6 text-white/80">
+          <h3 class="mb-4 text-xl font-semibold text-white">Professional Summary</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2"><span class="text-orange-400">🎯</span> Demonstrated dedication and strong work ethic as a hard worker.</li>
+            <li class="flex items-start gap-2"><span class="text-orange-400">⚡</span> Quick learner with proven adaptability to new information and skills.</li>
+            <li class="flex items-start gap-2"><span class="text-orange-400">🌊</span> Gained knowledge of ecosystem approaches to fisheries management—translating systems thinking into sales strategies.</li>
+            <li class="flex items-start gap-2"><span class="text-orange-400">🤝</span> Experienced in hands-on sales and marketing with direct customer engagement.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="space-y-8">
+      <div class="flex items-center gap-3">
+        <span class="h-12 w-1 rounded-full bg-orange-500"></span>
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-orange-200">Core Skills</p>
+          <h2 class="text-3xl font-bold text-white">Sales-Ready Strengths</h2>
+        </div>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Adaptability</h3>
+          <p class="mt-2 text-sm text-white/70">Thrives in fast-paced showroom floors and on-the-go street selling.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Analytical Thinking</h3>
+          <p class="mt-2 text-sm text-white/70">Translates customer cues into actionable sales angles.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Communication</h3>
+          <p class="mt-2 text-sm text-white/70">Clear, confident, and personable—online or in-person.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Problem-Solving</h3>
+          <p class="mt-2 text-sm text-white/70">Removes buying friction with solution-first thinking.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Time Management</h3>
+          <p class="mt-2 text-sm text-white/70">Manages multiple leads and field tasks efficiently.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Goal-Oriented</h3>
+          <p class="mt-2 text-sm text-white/70">Targets daily numbers and milestone goals relentlessly.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">Acquired Selling Skills</h3>
+          <p class="mt-2 text-sm text-white/70">Hands-on experience in pricing, pitching, and closing.</p>
+        </div>
+        <div class="glass-card group rounded-2xl p-5 transition hover:-translate-y-2 hover:border-orange-400">
+          <h3 class="text-lg font-semibold text-white">English Proficient</h3>
+          <p class="mt-2 text-sm text-white/70">Confident communicator for international clients.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="space-y-8">
+      <div class="flex items-center gap-3">
+        <span class="h-12 w-1 rounded-full bg-orange-500"></span>
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-orange-200">Work Experience</p>
+          <h2 class="text-3xl font-bold text-white">Hands-On Sales Hustle</h2>
+        </div>
+      </div>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <article class="glass-card rounded-3xl p-6">
+          <header class="mb-4 flex items-center justify-between">
+            <div>
+              <h3 class="text-xl font-semibold text-white">On-the-Job Training · Central Bangus Hatchery</h3>
+              <p class="text-sm text-white/70">2024 · Sales & Marketing Immersion</p>
+            </div>
+            <span class="rounded-full bg-orange-500 px-4 py-1 text-xs font-bold uppercase tracking-wide">Field Sales</span>
+          </header>
+          <ul class="space-y-3 text-sm text-white/80">
+            <li>💼 Ran hands-on sales marketing campaigns with measurable conversions.</li>
+            <li>🛻 Sold fresh vegetables across 5+ nearby municipalities—adapting offers per location.</li>
+            <li>🏙️ Drove orange sales via direct street selling in Tagbilaran City, engaging 30+ daily passersby.</li>
+            <li>🤝 Built rapport quickly, applying customer engagement techniques transferable to car showrooms.</li>
+          </ul>
+        </article>
+        <article class="glass-card rounded-3xl p-6">
+          <header class="mb-4 flex items-center justify-between">
+            <div>
+              <h3 class="text-xl font-semibold text-white">Part-Time Roles · Various Engagements</h3>
+              <p class="text-sm text-white/70">2019 – 2024</p>
+            </div>
+            <span class="rounded-full bg-orange-500 px-4 py-1 text-xs font-bold uppercase tracking-wide">Agile Ops</span>
+          </header>
+          <ul class="space-y-3 text-sm text-white/80">
+            <li>⏱️ Balanced academic excellence with part-time commitments, sharpening time management.</li>
+            <li>🧩 Applied adaptability and problem-solving to diverse work scenarios.</li>
+            <li>🎯 Maintained a goal-oriented mindset, ensuring deliverables met or exceeded expectations.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="space-y-8">
+      <div class="flex items-center gap-3">
+        <span class="h-12 w-1 rounded-full bg-orange-500"></span>
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-orange-200">Education & Certifications</p>
+          <h2 class="text-3xl font-bold text-white">Academic Edge & Industry Exposure</h2>
+        </div>
+      </div>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <article class="glass-card rounded-3xl p-6">
+          <header class="mb-4">
+            <p class="text-sm uppercase text-orange-300">Graduated June 2025</p>
+            <h3 class="text-2xl font-semibold text-white">Bachelor of Science in Fisheries · Cum Laude</h3>
+            <p class="text-sm text-white/70">BISU Calape Campus</p>
+          </header>
+          <p class="text-sm text-white/80">
+            Built a strong analytical foundation with ecosystem management principles, enabling data-driven sales insights and a disciplined academic track record celebrated with Cum Laude honors.
+          </p>
+        </article>
+        <article class="glass-card rounded-3xl p-6 space-y-3 text-sm text-white/80">
+          <h3 class="text-xl font-semibold text-white">Certifications & Affiliations</h3>
+          <ul class="space-y-2">
+            <li>🏅 Aquatic Ecology and Society (ATS) Member</li>
+            <li>📜 Fisheries Extension 2024 Participant</li>
+            <li>🔬 Research Lead: Utilization of Clams into Clamballs as Source of Food and Livelihood</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="space-y-10">
+      <div class="flex items-center gap-3">
+        <span class="h-12 w-1 rounded-full bg-orange-500"></span>
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-orange-200">Contact</p>
+          <h2 class="text-3xl font-bold text-white">Let’s Accelerate Your Sales Targets</h2>
+        </div>
+      </div>
+      <div class="grid gap-8 md:grid-cols-[1.2fr_0.8fr]">
+        <div class="glass-card rounded-3xl p-8">
+          <h3 class="text-2xl font-semibold text-white">Ready for Test Drives & Targets</h3>
+          <p class="mt-3 text-sm text-white/80">
+            I bring the optimism of a fresh graduate, the grit of a street seller, and the polish of a future showroom star. Let’s discuss how I can convert your leads into confident car owners.
+          </p>
+          <div class="mt-8 grid gap-6 text-sm text-white/90">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">📧</span>
+              <a href="mailto:dugenioheroap10@gmail.com" class="text-lg font-semibold text-orange-300 underline decoration-dotted decoration-white/40 hover:text-orange-200">dugenioheroap10@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">📞</span>
+              <a href="tel:+639942479237" class="text-lg font-semibold text-white hover:text-orange-200">0994 247 9237</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">📍</span>
+              <p class="text-lg font-semibold text-white">San Isidro, Pilar, Bohol</p>
+            </div>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="mailto:dugenioheroap10@gmail.com" class="rounded-full bg-orange-500 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-white shadow-lg shadow-orange-500/30 transition hover:-translate-y-1 hover:bg-orange-400">Schedule a Call</a>
+            <a href="#hero" class="rounded-full border border-white/30 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:-translate-y-1 hover:border-orange-400">View Highlights</a>
+          </div>
+        </div>
+        <div class="glass-card rounded-3xl p-8">
+          <h3 class="text-2xl font-semibold text-white">Quick Contact Form</h3>
+          <form class="mt-6 space-y-4 text-sm" onsubmit="event.preventDefault(); handleSubmit();">
+            <div>
+              <label for="name" class="block text-white/70">Full Name</label>
+              <input id="name" type="text" required class="mt-2 w-full rounded-2xl border border-white/20 bg-transparent px-4 py-3 text-white focus:border-orange-400 focus:outline-none">
+            </div>
+            <div>
+              <label for="email" class="block text-white/70">Email</label>
+              <input id="email" type="email" required class="mt-2 w-full rounded-2xl border border-white/20 bg-transparent px-4 py-3 text-white focus:border-orange-400 focus:outline-none">
+            </div>
+            <div>
+              <label for="message" class="block text-white/70">Message</label>
+              <textarea id="message" rows="4" required class="mt-2 w-full rounded-2xl border border-white/20 bg-transparent px-4 py-3 text-white focus:border-orange-400 focus:outline-none"></textarea>
+            </div>
+            <button type="submit" class="w-full rounded-2xl bg-orange-500 px-6 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:-translate-y-1 hover:bg-orange-400">
+              Send Message
+            </button>
+            <p id="form-status" class="text-center text-xs font-medium text-green-300 opacity-0 transition-opacity"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5 bg-slate-950/80 py-8 text-center text-sm text-white/60">
+    © <span id="year"></span> Hero Aaron Paul Dugenio · Sales Consultant Portfolio. Built for automotive success.
+  </footer>
+
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    navLinks.forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        const targetId = link.getAttribute('href').substring(1);
+        const section = document.getElementById(targetId);
+        section?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    const sections = document.querySelectorAll('main section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        const id = entry.target.getAttribute('id');
+        const link = document.querySelector(`.nav-link[href="#${id}"]`);
+        if (link) {
+          if (entry.isIntersecting) {
+            navLinks.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+          }
+        }
+      });
+    }, {
+      threshold: 0.3
+    });
+
+    sections.forEach(section => {
+      if (section.id) observer.observe(section);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit() {
+      const status = document.getElementById('form-status');
+      status.textContent = 'Message sent! I will reach out shortly.';
+      status.classList.remove('opacity-0');
+      setTimeout(() => status.classList.add('opacity-0'), 4000);
+      document.querySelector('#contact form').reset();
+    }
+  </script>
+</body>
+</html>
